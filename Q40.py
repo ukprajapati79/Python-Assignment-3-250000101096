@@ -1,4 +1,4 @@
-# Q40: Write a program to find common elements between two lists. <PARSED TEXT FOR PAGE: 5 / 8>
+# Q40: Write a program to find common elements between two lists.
 first = [int(value) for value in input("Enter first list: ").split()]
 second = [int(value) for value in input("Enter second list: ").split()]
 
